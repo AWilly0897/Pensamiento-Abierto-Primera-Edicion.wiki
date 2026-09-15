@@ -1,2 +1,5 @@
-Gracias a los usuarios que se sientan enfrente de la maquina y desarrolla de acuerdo a lo que el sistema va ingresando herramientas , lenguajes, aplicaciones, etc. Hoy las tecnologías son posibles a cada uno que le ha brindado su tiempo para darles  uso  para que se sigan sosteniendo y avanzando, porque si no fuera así no abría a disposición de las empresas un desarrollo mayor que avanza a velocidades vertiginosas, donde el tiempo para estudiar es el mismo es muy simple ver el desarrollo de mi programa y, en cuanto al software ya le he enunciado con mucha claridad.
-El futuro cambio se producirá de acuerdo si Vercel me mantiene el plan gratuito , porque ya a de mas de estar atrapado frente al ordenador, lo único que me falta es que les pague, ellos nos tendrían que pagar a nosotros. Creo que es muy factible que trabaje con Azure o sea con cosas que ya son viejas.
+Gracias a los usuarios que se sientan frente a la máquina y desarrollan de acuerdo con lo que el sistema va incorporando: herramientas, lenguajes, aplicaciones, etc.
+Hoy las tecnologías son posibles gracias a cada persona que ha brindado su tiempo para darles uso y permitir que sigan sosteniéndose y avanzando.
+
+Les dejo mis ideas, las cuales me gustaría que compartan en comentarios. Serán agregadas según su relevancia.
+Gracias por participar.
